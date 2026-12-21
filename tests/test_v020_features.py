@@ -20,12 +20,14 @@ def test_version_and_gemini_default_model(monkeypatch):
 def test_brand_profile_configurable_fields_and_prompt():
     profile = get_el_laundry_profile()
     assert isinstance(profile, BrandProfile)
-    assert any("$1.00/lb" in fact for fact in profile.pricing_facts)
+    assert any("$1.25/lb" in fact for fact in profile.pricing_facts)
     assert "2:00 PM" in profile.cutoff_time
     assert "laundry mat" in profile.forbidden_terms
+    assert "$1.00/lb" in profile.forbidden_terms
+    assert "mínimo 15 lbs" in profile.forbidden_terms
 
     prompt = build_system_prompt(profile)
-    assert "$1.00/lb" in prompt
+    assert "$1.25/lb" in prompt
     assert "2:00 PM" in prompt
     assert "laundry mat" in prompt
 
