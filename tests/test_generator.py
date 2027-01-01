@@ -31,7 +31,7 @@ def _sample_post_payload(
             "title": title_es,
             "excerpt": "Descubre cómo ahorrar horas semanales con lavado profesional.",
             "keywords": ["lavado y doblado", "hialeah"],
-            "key_takeaways": ["Mismo día antes de las 2 PM", "Precios desde $1.40/lb"],
+            "key_takeaways": ["Mismo día antes de las 2 PM", "Precios desde $1.25/lb Mar–Jue"],
             "sections": [
                 {
                     "heading": "Ahorro de Tiempo",
@@ -46,7 +46,7 @@ def _sample_post_payload(
             "title": title_en,
             "excerpt": "Discover how to save hours every week with professional laundry care.",
             "keywords": ["wash and fold", "hialeah"],
-            "key_takeaways": ["Same day before 2 PM", "Prices from $1.40/lb"],
+            "key_takeaways": ["Same day before 2 PM", "Prices from $1.25/lb Tue–Thu"],
             "sections": [
                 {
                     "heading": "Time Savings",

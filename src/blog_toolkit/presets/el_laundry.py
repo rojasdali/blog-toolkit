@@ -34,7 +34,7 @@ EL_LAUNDRY_DATA: dict[str, Any] = {
         ],
     },
     "services": [
-        "Lavado y Doblado (Wash & Fold) el mismo día dejando antes de las 2:00 PM ($1.25/lb Mar-Jue Especial de Mitad de Semana, $1.40/lb Lunes, $1.75/lb Vie-Dom; mínimo 12 lbs)",
+        "Lavado y Doblado (Wash & Fold) el mismo día dejando antes de las 2:00 PM ($1.25/lb Mar-Jue Especial de Mitad de Semana, $1.50/lb solo detergente o $1.75/lb todo incluido Vie-Lun; mínimo 12 lbs)",
         "Lavadoras Gigantes Electrolux de hasta 65 lbs para edredones King/Queen y cobijas pesadas ($9-$20 en drop-off; $4.00-$8.50 en autoservicio)",
         "Servicio Comercial de Lavandería B2B para Airbnb, peluquerías, spas, clínicas médicas, restaurantes y uniformes industriales",
         "Lavandería de Monedas (Autoservicio) moderna, rápida y con aire acondicionado (secadoras a $0.25 por 5-10 min)",
@@ -46,7 +46,7 @@ EL_LAUNDRY_DATA: dict[str, Any] = {
         "Atención bilingüe con trato de familia",
     ],
     "pricing_facts": [
-        "Wash & Fold Drop-Off: $1.25/lb Martes a Jueves (Midweek Special), $1.40/lb Lunes, $1.75/lb Viernes a Domingo (mínimo 12 lbs toda la semana)",
+        "Wash & Fold Drop-Off: $1.25/lb Martes a Jueves (Midweek Special, todo incluido); Viernes a Lunes $1.50/lb solo detergente o $1.75/lb todo incluido (mínimo 12 lbs toda la semana)",
         "Oferta LAUNDRYAI: $5.00 OFF en la primera orden Wash & Fold de 12+ lbs o Edredón King ($19 baja a $14)",
         "Edredones / Comforters Drop-Off: $9–$20 tarifa plana según tamaño (Twin/Full/Queen/King)",
         "Autoservicio Lavadoras Gigantes 65 lbs (20 kg): $4.00–$8.50 por ciclo; Secadoras: $0.25 por 5–10 min",
@@ -54,10 +54,10 @@ EL_LAUNDRY_DATA: dict[str, Any] = {
     "cutoff_time": "2:00 PM para entrega el mismo día en Wash & Fold; Último lavado (Last Wash) 8:00 PM todos los días (cierre 9:00 PM)",
     "forbidden_terms": [
         "laundry mat", "tienda desatendida", "sin personal", "máquinas rotas", "precios ocultos",
-        "planchado", "wi-fi", "wifi", "80 lbs", "$1.40/lb Lun-Jue", "$1.40/lb Mon-Thu",
+        "planchado", "wi-fi", "wifi", "80 lbs", "$1.40/lb Lun-Jue", "$1.40/lb Mon-Thu", "$1.40/lb", "$1.40",
         "24 horas", "open 24 hours", "antes de las 3:00 pm", "antes de las 3 pm",
         "before 3:00 pm", "before 3 pm", "mínimo 10 lbs", "minimo 10 lbs", "10 lb min",
-        "10-lb min", "$10 off", "$10 de descuento", "viernes a lunes", "friday through monday",
+        "10-lb min", "$10 off", "$10 de descuento",
         "$1.00/lb", "$1.00", "$1/lb", "mínimo 15 lbs", "minimo 15 lbs", "15 lb min", "15-lb min",
     ],
     "primary_language": "es",

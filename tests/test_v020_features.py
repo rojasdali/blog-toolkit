@@ -97,7 +97,7 @@ def test_el_laundry_blocks_pr22_wrong_policies():
         category="wash-and-fold",
         es=PostLocaleContent(
             title="Guía de prueba para lavado por libra en Hialeah",
-            excerpt="Deja antes de las 3:00 PM con mínimo 10 lbs de viernes a lunes.",
+            excerpt="Deja antes de las 3:00 PM con mínimo 10 lbs a $1.40/lb.",
             keywords=["kw"],
             key_takeaways=["Takeaway suficientemente largo para pasar validacion"],
             sections=[BlogSection(heading="H", paragraphs=["Usa código para $10 OFF."])],
@@ -105,7 +105,7 @@ def test_el_laundry_blocks_pr22_wrong_policies():
         ),
         en=PostLocaleContent(
             title="Sample wash and fold guide in Hialeah Sedanos",
-            excerpt="Drop off before 3:00 PM with 10 lb min Friday through Monday.",
+            excerpt="Drop off before 3:00 PM with 10 lb min at $1.40/lb.",
             keywords=["kw"],
             key_takeaways=["Sufficiently long key takeaway item for validation"],
             sections=[BlogSection(heading="H", paragraphs=["Claim $10 OFF today."])],
@@ -116,4 +116,4 @@ def test_el_laundry_blocks_pr22_wrong_policies():
     assert any("3:00 pm" in v.lower() for v in violations)
     assert any("10 lb" in v.lower() for v in violations)
     assert any("$10 off" in v.lower() for v in violations)
-    assert any("viernes a lunes" in v.lower() for v in violations)
+    assert any("$1.40/lb" in v.lower() for v in violations)
